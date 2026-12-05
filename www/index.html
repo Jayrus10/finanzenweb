@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es" data-visual="DEFAULT" data-mode="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#007BFF" />
+  <meta name="application-name" content="FinanZen" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="FinanZen" />
+  <title>FinanZen · v1.3.0</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="icon" type="image/webp" href="assets/img_app_icon.webp" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="splash-overlay" class="splash-overlay" aria-hidden="false">
+    <div class="splash-glow"></div>
+    <div class="splash-center">
+      <div class="splash-logo-card">
+        <img src="assets/img_app_icon.webp" alt="FinanZen" />
+      </div>
+      <div class="splash-bars" aria-hidden="true">
+        <span style="--bar-color:#007BFF;--bar-h:42%;--bar-d:0ms"></span>
+        <span style="--bar-color:#0891B2;--bar-h:64%;--bar-d:60ms"></span>
+        <span style="--bar-color:#F97316;--bar-h:82%;--bar-d:120ms"></span>
+        <span style="--bar-color:#10B981;--bar-h:100%;--bar-d:180ms"></span>
+      </div>
+      <h1 class="splash-title">FinanZen</h1>
+      <p id="splash-subtitle" class="splash-subtitle">Control financiero inteligente</p>
+    </div>
+    <div class="splash-footer">
+      <div class="splash-progress-track">
+        <div id="splash-progress-fill" class="splash-progress-fill"></div>
+      </div>
+      <span class="splash-version">v1.3.0 · Web</span>
+    </div>
+  </div>
+
+  <div id="pin-overlay" class="pin-overlay hidden" role="dialog" aria-modal="true"></div>
+  <div id="wizard-overlay" class="wizard-overlay hidden" role="dialog" aria-modal="true"></div>
+
+  <div id="app-shell" class="app-shell">
+    <!-- Mobile Drawer Backdrop + Drawer -->
+    <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+    <aside id="app-drawer" class="app-drawer" aria-label="Menú lateral"></aside>
+
+    <!-- Desktop / Tablet Navigation Rail -->
+    <aside id="nav-rail" class="nav-rail" aria-label="Navegación principal"></aside>
+
+    <!-- Main Column -->
+    <div class="app-main-column">
+      <header id="top-bar" class="top-bar"></header>
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Navegación inferior"></nav>
+
+    <!-- Floating Action Button -->
+    <button id="main-fab" class="main-fab" type="button" aria-label="Registrar movimiento"></button>
+  </div>
+
+  <!-- Onboarding Guided Tour Overlay -->
+  <div id="tour-overlay" class="tour-overlay hidden"></div>
+
+  <!-- Modals / Bottom Sheets Root -->
+  <div id="modal-root" class="modal-root"></div>
+
+  <!-- Snackbar / Toast Container -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Hidden File Input for JSON Import -->
+  <input id="json-file-input" type="file" accept="application/json,.json" class="sr-only" />
+
+  <!-- Printable Report Area (for PDF export via Print) -->
+  <section id="print-report" class="print-report"></section>
+
+  <!-- Ordered classic scripts so file:// and http(s):// both work identically -->
+  <script defer src="js/models.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/calc.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/screens_core.js"></script>
+  <script defer src="js/screens_secondary.js"></script>
+  <script defer src="js/modals.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
