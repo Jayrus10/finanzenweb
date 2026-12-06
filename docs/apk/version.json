@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "checkIntervalHours": 12,
+
+  "latest": {
+    "versionCode": 38,
+    "versionName": "1.1.0",
+    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://github.com/USUARIO/finanzen-updates/releases/download/v1.1.0/finanzen-v38-release.apk",
+    "sha256": "PEGA_AQUI_EL_SHA256_DEL_APK",
+    "sizeMB": 18.5,
+    "notes": {
+      "es": [
+        "Nuevo: días restantes hasta tu cobro y costo de cada gasto en horas de trabajo.",
+        "Mejoras de rendimiento en teléfonos de gama media.",
+        "Correcciones de errores en deudas y recurrentes."
+      ],
+      "en": [
+        "New: days left until payday and the cost of each expense in working hours.",
+        "Performance improvements on mid-range phones.",
+        "Bug fixes in debts and recurring payments."
+      ]
+    }
+  },
+
+  "minSupportedVersionCode": 30,
+  "forceUpdateMessage": {
+    "es": "Esta versión ya no es compatible. Actualiza FinanZen para seguir usándola. Tus datos no se pierden.",
+    "en": "This version is no longer supported. Update FinanZen to keep using it. Your data is safe."
+  },
+
+  "legal": {
+    "updatedAt": "2026-12-06",
+    "terms": {
+      "es": "FinanZen es una herramienta personal de organización financiera. La información y los consejos que muestra son orientativos y no constituyen asesoría financiera, legal ni fiscal. Eres responsable de las decisiones que tomes con tu dinero y de verificar que los datos que registras sean correctos. La app se ofrece tal cual, sin garantías, y puede cambiar o dejar de estar disponible. Al usarla aceptas estos términos.",
+      "en": "FinanZen is a personal tool for organizing your finances. The information and tips it shows are for guidance only and are not financial, legal or tax advice. You are responsible for the decisions you make with your money and for checking that the data you enter is correct. The app is provided as is, without warranties, and may change or become unavailable. By using it you accept these terms."
+    },
+    "privacy": {
+      "es": "Tus datos financieros se guardan únicamente en tu dispositivo. FinanZen no requiere cuenta y no los envía a ningún servidor. La app consulta un archivo público para comprobar si hay versiones nuevas y puede descargar tipos de cambio; en esas consultas no se envía información de tus movimientos. Si activas funciones de IA, solo se envían los datos mínimos necesarios, siempre con tu permiso. Puedes exportar o borrar tus datos cuando quieras desde Ajustes.",
+      "en": "Your financial data is stored only on your device. FinanZen does not require an account and does not send it to any server. The app reads a public file to check for new versions and may download exchange rates; those requests do not include any of your transactions. If you enable AI features, only the minimum data needed is sent, always with your permission. You can export or delete your data at any time from Settings."
+    }
+  }
+}
