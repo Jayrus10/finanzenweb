@@ -3,12 +3,12 @@
   "checkIntervalHours": 12,
 
   "latest": {
-    "versionCode": 38,
-    "versionName": "1.1.0",
+    "versionCode": 55,
+    "versionName": "1.4.0",
     "releaseDate": "2026-12-06",
-    "downloadUrl": "https://github.com/USUARIO/finanzen-updates/releases/download/v1.1.0/finanzen-v38-release.apk",
+    "downloadUrl": "https://jayrus10.github.io/finanzenweb/APK/-v55-release.apk",
     "sha256": "PEGA_AQUI_EL_SHA256_DEL_APK",
-    "sizeMB": 18.5,
+    "sizeMB": 4.0,
     "notes": {
       "es": [
         "Nuevo: días restantes hasta tu cobro y costo de cada gasto en horas de trabajo.",
