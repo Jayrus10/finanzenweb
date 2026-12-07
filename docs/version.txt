@@ -4,16 +4,16 @@
 
   "latest": {
     "versionCode": 55,
-    "versionName": "1.4.0",
-    "releaseDate": "2026-12-06",
-    "downloadUrl": "https://jayrus10.github.io/finanzenweb/APK/-v55-release.apk",
+    "versionName": "1.3.0",
+    "releaseDate": "2026-12-07",
+    "downloadUrl": "https://jayrus10.github.io/finanzenweb/apk/-v55-release.apk",
     "sha256": "PEGA_AQUI_EL_SHA256_DEL_APK",
     "sizeMB": 4.0,
     "notes": {
       "es": [
-        "Nuevo: días restantes hasta tu cobro y costo de cada gasto en horas de trabajo.",
-        "Mejoras de rendimiento en teléfonos de gama media.",
-        "Correcciones de errores en deudas y recurrentes."
+        "Nuevo: Lector de Google Wallet y bancos.",
+        "Presupuesto diario mejorado.",
+        "Costo en horas de trabajo.","Visor especial de Términos y Privacidad"
       ],
       "en": [
         "New: days left until payday and the cost of each expense in working hours.",
@@ -23,7 +23,7 @@
     }
   },
 
-  "minSupportedVersionCode": 30,
+  "minSupportedVersionCode": 55,
   "forceUpdateMessage": {
     "es": "Esta versión ya no es compatible. Actualiza FinanZen para seguir usándola. Tus datos no se pierden.",
     "en": "This version is no longer supported. Update FinanZen to keep using it. Your data is safe."
